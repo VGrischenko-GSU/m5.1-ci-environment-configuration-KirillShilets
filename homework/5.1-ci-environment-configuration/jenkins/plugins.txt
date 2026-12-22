@@ -1,0 +1,9 @@
+workflow-aggregator
+git
+configuration-as-code
+credentials-binding
+docker-workflow
+maven-plugin
+nodejs
+sonar
+nexus-artifact-uploader

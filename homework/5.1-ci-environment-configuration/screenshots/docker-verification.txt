@@ -1,0 +1,19 @@
+Docker containers (observed)
+
+NAMES          STATUS                        PORTS
+ci-nexus       Up About a minute (healthy)   127.0.0.1:8081->8081/tcp
+ci-sonarqube   Up About a minute (healthy)   127.0.0.1:9000->9000/tcp
+ci-postgres    Up About a minute (healthy)   5432/tcp
+ci-jenkins     Up 7 minutes (healthy)        127.0.0.1:8080->8080/tcp
+
+Network inspection (selected fields)
+
+Network: ci-net
+Driver: bridge
+Subnet: 172.22.0.0/16
+Containers:
+  ci-sonarqube 172.22.0.3/16
+  ci-nexus 172.22.0.4/16
+  ci-jenkins 172.22.0.2/16
+
+PostgreSQL port bindings: {}
